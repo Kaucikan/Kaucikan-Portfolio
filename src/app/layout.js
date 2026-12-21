@@ -23,7 +23,15 @@ export default function RootLayout({ children }) {
           rel="stylesheet"
         />
       </head>
-      <body>{children}</body>
+      <body>{children}<script
+  src="https://app.unifiedrag.com/widget.js?v=2.1"
+  data-chatbot-id="01a29824-b0b6-707a-a5c2-45eb3d3a7b0a"
+  data-api-url="https://backend.unifiedrag.com/api"
+  data-color="#000000"
+  data-position="bottom-right"
+  data-avatar-url="https://backend.unifiedrag.com/api/default-chatbot-icon"
+  data-auto-open="false"
+></script></body>
     </html>
   );
 }
